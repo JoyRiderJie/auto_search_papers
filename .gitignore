@@ -1,0 +1,11 @@
+config.py
+*.csv
+*.log
+*.txt
+paper*.md
+results*.md
+__pycache__
+txt/
+results/
+!.gitignore
+!requirements.txt
